@@ -1,0 +1,115 @@
+
+
+@import url('https://fonts.googleapis.com/css?family=Nunito:400,600,700');
+
+/*font-family: 'Nunito', sans-serif;*/
+
+
+body{
+	background: #22655d!important;
+}
+
+
+
+
+
+.ui-header{
+	padding: 5% 0 10%;
+	border: none;
+	background: none;
+}
+
+.ui-header .ui-title{
+	width: 150px;
+	margin: 0 auto;
+}
+
+.ui-header .ui-title img{
+	width: 100%;
+	height: auto;
+}
+
+
+
+
+
+
+/* LOGIN */
+
+body.home .ui-content{
+	padding: 20px;
+	margin: 0 20px;
+	background: #fff;
+	border-radius: 10px;
+	position: relative;
+}
+
+body.home .ui-field-contain{
+	padding: 0;
+	margin: 0 0 30px;
+}
+
+body.home .ui-input-text{
+	border: none;
+}
+
+
+body.home .ui-content p{
+	margin: 0 0 20px;
+	font-family: 'Nunito', sans-serif;
+	color: #333;
+}
+
+body.home .ui-content .bt-link{
+	margin-top: 20px;
+	text-align: center;
+	display: block;
+	font-family: 'Nunito', sans-serif;
+	color: #48639C;
+	font-size: 13px;
+}
+
+
+body.home .ui-field-contain>label{
+	font-family: 'Nunito', sans-serif;
+}
+
+body.home .ui-input-text input{
+	padding: 10px 5px;
+	border: none;
+	font-family: 'Nunito', sans-serif;
+	border-bottom: 1px solid #ccc;
+}
+
+
+body.home .ui-content form .ui-btn{
+	border: none;
+	border-radius: 100px;
+	background: #214E34;
+	color: #fff;
+	font-family: 'Nunito', sans-serif;
+	font-weight: 700;
+}
+
+
+.sign{
+	margin: 20px 0;
+	display: block;
+	text-align: center;
+	font-family: 'Nunito', sans-serif;
+	font-size: 11px;
+	color: #fff;
+}
+
+
+
+.ui-page-theme-a .ui-btn, html .ui-bar-a .ui-btn, html .ui-body-a .ui-btn, html body .ui-group-theme-a .ui-btn, html head + body .ui-btn.ui-btn-a, .ui-page-theme-a .ui-btn:visited, html .ui-bar-a .ui-btn:visited, html .ui-body-a .ui-btn:visited, html body .ui-group-theme-a .ui-btn:visited, html head + body .ui-btn.ui-btn-a:visited{
+	background: none;
+	border: none;
+}
+
+
+
+
+
+

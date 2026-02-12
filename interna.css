@@ -1,0 +1,294 @@
+@import url('https://fonts.googleapis.com/css?family=Nunito:400,600,700');
+
+/* Global Styles */
+body {
+  background: #22655d !important;
+}
+
+/* Header */
+.ui-header {
+  padding: 5% 0 2%;
+  border: none;
+  background: none !important;
+  font-family: 'Nunito', sans-serif;
+}
+.ui-header .ui-title {
+  width: 150px;
+  margin: 0 auto;
+  text-shadow: none;
+  color: #fff;
+}
+.ui-header .ui-title img {
+  width: 70%;
+  height: auto;
+}
+
+/* Footer Signature */
+.sign {
+  margin: 20px 0;
+  display: block;
+  text-align: center;
+  font-family: 'Nunito', sans-serif;
+  font-size: 11px;
+  color: #fff;
+  text-shadow: none;
+}
+
+/* Page Layout */
+.ui-page {
+  background: none;
+}
+.ui-body {
+  margin: 0 15px;
+}
+
+/* Listview First Item */
+.ui-listview > li.ui-first-child,
+.ui-listview > li.ui-first-child > a.ui-btn {
+  padding: .8em 1.143em;
+  text-align: center;
+  text-transform: uppercase;
+  font-family: 'Nunito', sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+}
+
+/* Form Fields */
+.ui-body .ui-field-contain > label {
+  font-family: 'Nunito', sans-serif;
+}
+.ui-body .ui-input-text input {
+  padding: 10px 5px;
+  border: none;
+  font-family: 'Nunito', sans-serif;
+}
+.ui-body .ui-field-contain {
+  border: none;
+}
+
+/* Buttons and Links */
+.ui-page-theme-a .ui-btn,
+.ui-page-theme-a .ui-link {
+  font-family: 'Nunito', sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+.ui-page-theme-a .ui-link {
+  padding: .7em 1.5em;
+  border: none;
+  border-radius: 100px;
+  background: #214E34 !important;
+  color: #fff !important;
+  text-shadow: none !important;
+}
+.ui-page-theme-a .ui-btn:focus {
+  box-shadow: 0 0 6px #ccc;
+}
+.ui-page-theme-a .ui-btn.ui-btn-active {
+  background-color: #0a393a;
+  border-color: none;
+  color: #fff;
+  text-shadow: none;
+}
+
+/* Tables */
+.ui-content table thead * {
+  color: white !important;
+  font-size: 12px;
+  text-shadow: none;
+}
+.ui-content table thead th:first-child {
+  text-align: left;
+}
+.ui-content table tbody th {
+  padding: 0 15px;
+  font-size: 13px;
+}
+
+/* Responsive Table Hiding */
+@media only screen and (max-width: 800px) {
+  #unseen table td:nth-child(2),
+  #unseen table th:nth-child(2) { display: none; }
+}
+@media only screen and (max-width: 640px) {
+  #unseen table td:nth-child(4),
+  #unseen table th:nth-child(4),
+  #unseen table td:nth-child(7),
+  #unseen table th:nth-child(7),
+  #unseen table td:nth-child(8),
+  #unseen table th:nth-child(8) { display: none; }
+}
+
+/* Generic Table Styles */
+table {
+  font-family: arial;
+  max-width: 100%;
+  background-color: transparent;
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+.table {
+  width: 100%;
+  margin-bottom: 20px;
+}
+.table th,
+.table td {
+  font-weight: normal;
+  font-size: 12px;
+  padding: 8px 15px;
+  line-height: 20px;
+  text-align: left;
+  vertical-align: middle;
+  border-top: 1px solid #dddddd;
+}
+.table thead th {
+  background: #eeeeee;
+  vertical-align: bottom;
+}
+.table tbody > tr:nth-child(odd) > td,
+.table tbody > tr:nth-child(odd) > th {
+  background-color: #fafafa;
+}
+.table .t-small { width: 5%; }
+.table .t-medium { width: 15%; }
+.table .t-status { font-weight: bold; }
+.table .t-active { color: #46a546; }
+.table .t-inactive { color: #e00300; }
+.table .t-draft { color: #f89406; }
+.table .t-scheduled { color: #049cdb; }
+
+/* Mobile-Friendly Table Action */
+@media (max-width: 480px) {
+  .table-action thead { display: none; }
+  .table-action tr { border-bottom: 1px solid #dddddd; }
+  .table-action td { border: 0; }
+  .table-action td:not(:first-child) { display: block; }
+}
+
+/* Menu Grid */
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 1rem;
+  margin: 1rem;
+}
+.menu-grid .ui-btn {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background: #fff !important;
+  color: #214E34 !important;
+  border-radius: .5rem !important;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15) !important;
+  padding: .5rem !important;
+  min-height: 100px !important;
+  font-size: .75rem !important;
+  line-height: 1.2 !important;
+  text-align: center !important;
+  white-space: normal !important;
+  position: relative !important;
+}
+.menu-grid .ui-btn:after {
+  content: '' !important;
+  display: block !important;
+  order: -1 !important;
+  position: static !important;
+  transform: none !important;
+  width: 1.8rem !important;
+  height: 1.8rem !important;
+  margin-bottom: .4rem !important;
+  background-size: 1.8rem 1.8rem !important;
+}
+.menu-grid .ui-btn .ui-icon {
+  display: none !important;
+}
+
+/* Utility Buttons */
+.green-button {
+  background-color: #22655D !important;
+  color: white !important;
+  border-color: #22655D !important;
+  font-weight: normal !important;
+}
+.green-button:hover {
+  background-color: darkgreen !important;
+  border-color: darkgreen !important;
+}
+.blue-button {
+  background-color: #104a64 !important;
+  color: white !important;
+  border-color: #104a64 !important;
+  font-weight: normal !important;
+}
+.blue-button:hover {
+  background-color: rgb(53, 50, 224) !important;
+  border-color: rgb(53, 50, 224) !important;
+}
+
+/* Custom Table & Controls */
+.custom-table {
+  width: 100%;
+  margin-top: 20px;
+  border-collapse: collapse;
+  background-color: #f9f9f9;
+}
+.custom-th, .custom-td {
+  border: 1px solid #ddd;
+  padding: 16px;
+  text-align: center;
+  word-wrap: break-word;
+}
+.custom-input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  margin-bottom: 10px;
+}
+.custom-button {
+  padding: 6px 12px;
+  border: none;
+  background-color: #f44336;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 10px;
+  white-space: nowrap;
+}
+.custom-button:hover {
+  background-color: #d32f2f;
+}
+
+#pagamentos-container {
+  background-color: #f0f0f0;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+.pg-button {
+  background-color: #ADD8E6;
+}
+
+#charCount {
+  text-align: center;
+  margin: 10px auto;
+  width: 100%;
+  max-width: 500px;
+}
+
+.yellow-button {
+  background-color: #c06c27 !important;
+  color: white !important;
+  border-color: #c06c27 !important;
+  font-weight: normal !important;
+}
+.bluyellowe-button:hover {
+  background-color: #794922 !important;
+  border-color: #794922 !important;
+}
+/* Ajuste do tamanho da fonte nas linhas de pagamento */
+.pagamento-row .custom-td {
+  font-size: 12px; /* coloque o tamanho que desejar */
+}

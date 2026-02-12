@@ -1,0 +1,78 @@
+.caixa {
+    width: 100%;
+}
+
+.wrap {
+    padding: 15px;
+    margin-top: 30px;
+    border-radius: 10px;
+    border: 1px solid #e8e8e8;
+    background: #fff;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+header {
+    padding: 10px 0;
+}
+
+header h1 {
+    margin: 0 0 4px;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+header h1 span {
+    font-size: 14px;
+    display: block;
+    font-weight: 300;
+    /* text-transform: uppercase;*/
+}
+
+h2 span {
+    font-size: 8px;
+    display: block;
+    font-weight: 300;
+    text-transform: uppercase;
+}
+
+table {
+    color: #333;
+}
+
+table thead {
+    background: #22655d;
+    color: rgba(255, 255, 255, .15);
+    font-size: 12px;
+    text-shadow: 0 0 white;
+}
+
+.mudatitulo {
+    background: #22655d;
+    color: rgba(255, 255, 255, .15);
+    font-size: 12px;
+    text-shadow: 0 0 white;
+}
+
+table td {
+    white-space: pre-wrap;
+}
+
+.basic-quebra tr td {
+    white-space: pre-wrap;
+}
+
+table .right {
+    text-align: right;
+}
+
+table tfoot {
+    text-align: right;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+@media (max-width: 480px) {}
+
+@media (max-width: 370px) {}
+
+@media (max-width: 320px) {}

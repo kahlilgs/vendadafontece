@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css?family=Nunito:400,600,700');
+
+/* Corpo da página */
+body {
+  background: #22655d !important;
+}
+
+/* Cabeçalho */
+.ui-header {
+  padding: 5% 0 2%;
+  border: none;
+  background: none !important;
+  font-family: 'Nunito', sans-serif;
+}
+.ui-header .ui-title {
+  width: 150px;
+  margin: 0 auto;
+  text-shadow: none;
+  color: #fff;
+}
+.ui-header .ui-title img {
+  width: 70%;
+  height: auto;
+}
+
+/* Assinatura inferior */
+.sign {
+  margin: 20px 0;
+  text-align: center;
+  font-family: 'Nunito', sans-serif;
+  font-size: 11px;
+  color: #fff;
+}
+
+/* Conteúdo principal */
+.ui-page { background: none; }
+.ui-body { margin: 0 15px; }
+
+/* Links e botões padrão */
+.ui-page-theme-a .ui-btn,
+.ui-page-theme-a .ui-link {
+  font-family: 'Nunito', sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+.ui-page-theme-a .ui-link {
+  padding: .7em 1.5em;
+  border-radius: 100px;
+  background: #214E34 !important;
+  color: #fff !important;
+}
+.ui-page-theme-a .ui-btn:focus { box-shadow: 0 0 6px #ccc; }
+.ui-page-theme-a .ui-btn.ui-btn-active { background-color: #0a393a; color: #fff; }
+
+/* Tabelas e formulários estilizados */
+.ui-content table thead * { color: white !important; font-size: 12px; }
+.ui-content table tbody th { padding: 0 15px; font-size: 13px; }
+.ui-body .ui-input-text input { padding: 10px 5px; border: none; }
+
+/* Grid do menu moderno */
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 1rem;
+  margin: 1rem;
+}
+
+/* Cards do menu */
+.menu-grid .ui-btn {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background: #fff !important;
+  color: #214E34 !important;
+  border-radius: .5rem !important;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15) !important;
+  padding: .5rem !important;
+  min-height: 100px !important;
+  font-size: .75rem !important;
+  line-height: 1.2 !important;
+  text-align: center !important;
+  white-space: normal !important;
+  position: relative !important;
+}
+
+/* Ícone via pseudo-elemento do jQM ajustado como primeiro flex-item */
+.menu-grid .ui-btn:after {
+  content: '' !important;
+  display: block !important;
+  order: -1 !important;
+  position: static !important;
+  transform: none !important;
+  width: 1.8rem !important;
+  height: 1.8rem !important;
+  margin-bottom: .4rem !important;
+  background-size: 1.8rem 1.8rem !important;
+}
+
+/* Remove span.ui-icon interno se existir para evitar duplicação */
+.menu-grid .ui-btn .ui-icon {
+  display: none !important;
+}
+
+
+

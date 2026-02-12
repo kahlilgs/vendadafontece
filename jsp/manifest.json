@@ -1,0 +1,38 @@
+{
+  "short_name": "Unique",
+  "name": "Web App administrativo",
+  "description": "Consulta de Faturamento",
+  "icons": [
+    {
+      "src": "/icon/hd_small/64.png",
+      "type": "image/png",
+      "sizes": "64x64"
+    },
+    {
+      "src": "/icon/hd_small/128.png",
+      "type": "image/png",
+      "sizes": "128x128"
+    }
+  ],
+  "start_url": "/venda",
+  "background_color": "#3367D6",
+  "display": "standalone",
+  "scope": "/",
+  "theme_color": "#3367D6",
+  "shortcuts": [
+    {
+      "name": "UniqueAdmin",
+      "short_name": "UniqueAdmin",
+      "description": "Consulta de venda",
+      "url": "/venda/index.php",
+      "icons": [{ "src": "/icon/hd_small/64.png", "sizes": "64x64" }]
+    },
+    {
+      "name": "How's weather tomorrow?",
+      "short_name": "Tomorrow",
+      "description": "View weather information for tomorrow",
+      "url": "/tomorrow?source=pwa",
+      "icons": [{ "src": "/images/tomorrow.png", "sizes": "192x192" }]
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+/*
+================================================================================
+ARQUIVO MESTRE DE ESTILOS: moderno.css
+ESTE ARQUIVO COMBINA AS DEFINIÇÕES DE ÍCONES E O NOSSO TEMA CUSTOMIZADO
+================================================================================
+*/
+
+/* PARTE 1: DEFINIÇÕES DE ÍCONES DO JQUERY MOBILE 1.4.5 */
+/* Copiado do arquivo original para garantir que sejam carregados sem conflito */
+.ui-icon-bars:after{background-image:url(data:image/svg+xml;charset=US-ASCII,%3C%3Fxml%20version%3D%221.0%22%20encoding%3D%22iso-8859-1%22%3F%3E%3C!DOCTYPE%20svg%20PUBLIC%20%22-%2F%2FW3C%2F%2FDTD%20SVG%201.1%2F%2FEN%22%20%22http%3A%2F%2Fwww.w3.org%2FGraphics%2FSVG%2F1.1%2FDTD%2Fsvg11.dtd%22%3E%3Csvg%20version%3D%221.1%22%20id%3D%22Layer_1%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Axlink%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2Fxlink%22%20x%3D%220px%22%20y%3D%220px%22%20%20width%3D%2214px%22%20height%3D%2214px%22%20viewBox%3D%220%200%2014%2014%22%20style%3D%22enable-background%3Anew%200%200%2014%2014%3B%22%20xml%3Aspace%3D%22preserve%22%3E%3Cg%3E%3Crect%20width%3D%2214%22%20height%3D%223%22%2F%3E%3Crect%20y%3D%2211%22%20width%3D%2214%22%20height%3D%223%22%2F%3E%3Crect%20y%3D%225.5%22%20width%3D%2214%22%20height%3D%223%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E)}.ui-icon-back:after{background-image:url(data:image/svg+xml;charset=US-ASCII,%3C%3Fxml%20version%3D%221.0%22%20encoding%3D%22iso-8859-1%22%3F%3E%3C!DOCTYPE%20svg%20PUBLIC%20%22-%2F%2FW3C%2F%2FDTD%20SVG%201.1%2F%2FEN%22%20%22http%3A%2F%2Fwww.w3.org%2FGraphics%2FSVG%2F1.1%2FDTD%2Fsvg11.dtd%22%3E%3Csvg%20version%3D%221.1%22%20id%3D%22Layer_1%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Axlink%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2Fxlink%22%20x%3D%220px%22%20y%3D%220px%22%20%20width%3D%2214px%22%20height%3D%2214px%22%20viewBox%3D%220%200%2014%2014%22%20style%3D%22enable-background%3Anew%200%200%2014%2014%3B%22%20xml%3Aspace%3D%22preserve%22%3E%3Cpolygon%20points%3D%2214%2C0%2014%2C14%200%2C7%20%22%2F%3E%3C%2Fsvg%3E)}.ui-icon-edit:after{background-image:url(data:image/svg+xml;charset=US-ASCII,%3C%3Fxml%20version%3D%221.0%22%20encoding%3D%22iso-8859-1%22%3F%3E%3C!DOCTYPE%20svg%20PUBLIC%20%22-%2F%2FW3C%2F%2FDTD%20SVG%201.1%2F%2FEN%22%20%22http%3A%2F%2Fwww.w3.org%2FGraphics%2FSVG%2F1.1%2FDTD%2Fsvg11.dtd%22%3E%3Csvg%20version%3D%221.1%22%20id%3D%22Layer_1%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Axlink%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2Fxlink%22%20x%3D%220px%22%20y%3D%220px%22%20%20width%3D%2214px%22%20height%3D%2214px%22%20viewBox%3D%220%200%2014%2014%22%20style%3D%22enable-background%3Anew%200%200%2014%2014%3B%22%20xml%3Aspace%3D%22preserve%22%3E%3Cpath%20d%3D%22M1.666%2C12.334V14h1.666l8.334-8.334l-1.666-1.666L1.666%2C12.334z%20M13.416%2C2.584c0.116-0.116%2C0.116-0.416%2C0-0.584%20l-1.084-1.084c-0.116-0.116-0.416-0.116-0.584%2C0l-0.834%2C0.834l1.668%2C1.666L13.416%2C2.584z%22%2F%3E%3C%2Fsvg%3E)}.ui-icon-power:after{background-image:url(data:image/svg+xml;charset=US-ASCII,%3C%3Fxml%20version%3D%221.0%22%20encoding%3D%22iso-8859-1%22%3F%3E%3C!DOCTYPE%20svg%20PUBLIC%20%22-%2F%2FW3C%2F%2FDTD%20SVG%201.1%2F%2FEN%22%20%22http%3A%2F%2Fwww.w3.org%2FGraphics%2FSVG%2F1.1%2FDTD%2Fsvg11.dtd%22%3E%3Csvg%20version%3D%221.1%22%20id%3D%22Layer_1%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Axlink%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2Fxlink%22%20x%3D%220px%22%20y%3D%220px%22%20%20width%3D%2214px%22%20height%3D%2214px%22%20viewBox%3D%220%200%2014%2014%22%20style%3D%22enable-background%3Anew%200%200%2014%2014%3B%22%20xml%3Aspace%3D%22preserve%22%3E%3Cpath%20d%3D%22M6%2C0v6h2V0H6z%20M2.414%2C2.464L2.414%2C2.464C1.119%2C3.758%2C0.919%2C5.239%2C1.191%2C6.83L2.83%2C6.089%20C2.653%2C5.02%2C3.003%2C4.09%2C3.639%2C3.453l0%2C0c0.636-0.636%2C1.566-0.986%2C2.635-0.81l0.741-1.639%20C5.397%2C0.776%2C3.709%2C1.17%2C2.414%2C2.464z%20M11.586%2C2.464L11.586%2C2.464C12.881%2C3.758%2C13.081%2C5.239%2C12.809%2C6.83%20L11.17%2C6.089c0.177-1.069-0.174-1.999-0.809-2.636l0%2C0c-0.636-0.636-1.566-0.986-2.635-0.81l-0.741-1.639%20C8.603%2C0.776%2C10.291%2C1.17%2C11.586%2C2.464z%22%2F%3E%3C%2Fsvg%3E)}.ui-icon-search:after{background-image:url(data:image/svg+xml;charset=US-ASCII,%3C%3Fxml%20version%3D%221.0%22%20encoding%3D%22iso-8859-1%22%3F%3E%3C!DOCTYPE%20svg%20PUBLIC%20%22-%2F%2FW3C%2F%2FDTD%20SVG%201.1%2F%2FEN%22%20%22http%3A%2F%2Fwww.w3.org%2FGraphics%2FSVG%2F1.1%2FDTD%2Fsvg11.dtd%22%3E%3Csvg%20version%3D%221.1%22%20id%3D%22Layer_1%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Axlink%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2Fxlink%22%20x%3D%220px%22%20y%3D%220px%22%20%20width%3D%2214px%22%20height%3D%2214px%22%20viewBox%3D%220%200%2014%2014%22%20style%3D%22enable-background%3Anew%200%200%2014%2014%3B%22%20xml%3Aspace%3D%22preserve%22%3E%3Cpath%20d%3D%22M12.5%2C11h-0.79l-0.28-0.27c0.98-1.14%2C1.57-2.62%2C1.57-4.23c0-3.59-2.91-6.5-6.5-6.5S0.5%2C2.91%2C0.5%2C6.5%20s2.91%2C6.5%2C6.5%2C6.5c1.61%2C0%2C3.09-0.59%2C4.23-1.57l0.27%2C0.28v0.79l5%2C5l1.5-1.5L12.5%2C11z%20M6.5%2C11C4.01%2C11%2C2%2C8.99%2C2%2C6.5%20S4.01%2C2%2C6.5%2C2S11%2C4.01%2C11%2C6.5S8.99%2C11%2C6.5%2C11z%22%2F%3E%3C%2Fsvg%3E)}.ui-icon-star:after{background-image:url(data:image/svg+xml;charset=US-ASCII,%3C%3Fxml%20version%3D%221.0%22%20encoding%3D%22iso-8859-1%22%3F%3E%3C!DOCTYPE%20svg%20PUBLIC%20%22-%2F%2FW3C%2F%2FDTD%20SVG%201.1%2F%2FEN%22%20%22http%3A%2F%2Fwww.w3.org%2FGraphics%2FSVG%2F1.1%2FDTD%2Fsvg11.dtd%22%3E%3Csvg%20version%3D%221.1%22%20id%3D%22Layer_1%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Axlink%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2Fxlink%22%20x%3D%220px%22%20y%3D%220px%22%20%20width%3D%2214px%22%20height%3D%2214px%22%20viewBox%3D%220%200%2014%2014%22%20style%3D%22enable-background%3Anew%200%200%2014%2014%3B%22%20xml%3Aspace%3D%22preserve%22%3E%3Cpolygon%20points%3D%2214%2C5.333%209.111%2C4.667%207%2C0%204.889%2C4.667%200%2C5.333%203.556%2C8.667%202.667%2C14%207%2C11.667%2011.333%2C14%2010.444%2C8.667%20%22%2F%3E%3C%2Fsvg%3E)}.ui-icon-tag:after{background-image:url(data:image/svg+xml;charset=US-ASCII,%3C%3Fxml%20version%3D%221.0%22%20encoding%3D%22iso-8859-1%22%3F%3E%3C!DOCTYPE%20svg%20PUBLIC%20%22-%2F%2FW3C%2F%2FDTD%20SVG%201.1%2F%2FEN%22%20%22http%3A%2F%2Fwww.w3.org%2FGraphics%2FSVG%2F1.1%2FDTD%2Fsvg11.dtd%22%3E%3Csvg%20version%3D%221.1%22%20id%3D%22Layer_1%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Axlink%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2Fxlink%22%20x%3D%220px%22%20y%3D%220px%22%20%20width%3D%2214px%22%20height%3D%2214px%22%20viewBox%3D%220%200%2014%2014%22%20style%3D%22enable-background%3Anew%200%200%2014%2014%3B%22%20xml%3Aspace%3D%22preserve%22%3E%3Cpath%20d%3D%22M12.943%2C8.11l-5.698-5.7c-0.381-0.381-1.004-0.381-1.385%2C0l-4.57%2C4.57c-0.381%2C0.381-0.381%2C1.004%2C0%2C1.385%20l5.698%2C5.7c0.381%2C0.381%2C1.004%2C0.381%2C1.385%2C0l4.57-4.57C13.324%2C9.114%2C13.324%2C8.491%2C12.943%2C8.11z%20M3.285%2C5.286%20c-0.69%2C0-1.25-0.56-1.25-1.25s0.56-1.25%2C1.25-1.25s1.25%2C0.56%2C1.25%2C1.25S3.975%2C5.286%2C3.285%2C5.286z%22%2F%3E%3C%2Fsvg%3E)}.ui-icon-truck:after{background-image:url(data:image/svg+xml;charset=US-ASCII,%3C%3Fxml%20version%3D%221.0%22%20encoding%3D%22iso-8859-1%22%3F%3E%3C!DOCTYPE%20svg%20PUBLIC%20%22-%2F%2FW3C%2F%2FDTD%20SVG%201.1%2F%2FEN%22%20%22http%3A%2F%2Fwww.w3.org%2FGraphics%2FSVG%2F1.1%2FDTD%2Fsvg11.dtd%22%3E%3Csvg%20version%3D%221.1%22%20id%3D%22Layer_1%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Axlink%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2Fxlink%22%20x%3D%220px%22%20y%3D%220px%22%20%20width%3D%2214px%22%20height%3D%2214px%22%20viewBox%3D%220%200%2014%2014%22%20style%3D%22enable-background%3Anew%200%200%2014%2014%3B%22%20xml%3Aspace%3D%22preserve%22%3E%3Cg%3E%3Cpath%20d%3D%22M1%2C11.5c0%2C0.828%2C0.672%2C1.5%2C1.5%2C1.5S4%2C12.328%2C4%2C11.5S3.328%2C10%2C2.5%2C10S1%2C10.672%2C1%2C11.5z%22%2F%3E%3Cpath%20d%3D%22M9%2C11.5c0%2C0.828%2C0.672%2C1.5%2C1.5%2C1.5s1.5-0.672%2C1.5-1.5S11.328%2C10%2C10.5%2C10S9%2C10.672%2C9%2C11.5z%22%2F%3E%3Cpath%20d%3D%22M13.75%2C6H12V3c0-0.553-0.447-1-1-1H0.5C0.224%2C2%2C0%2C2.224%2C0%2C2.5V11h0.5c0.276%2C0%2C0.5%2C0.224%2C0.5%2C0.5%20c0%2C0.276-0.224%2C0.5-0.5%2C0.5H0.5C0.224%2C12%2C0%2C12.224%2C0%2C12.5V13h2.5c0-1.104%2C0.896-2%2C2-2s2%2C0.896%2C2%2C2H9V9H5.212%20l-1.4%2C0C3.396%2C9%2C3.104%2C8.75%2C3.029%2C8.342L2.01%2C3h8.99v5h2.5c0.138%2C0%2C0.25%2C0.112%2C0.25%2C0.25v1.5%20C14%2C9.888%2C13.888%2C10%2C13.75%2C10H9.5c-0.276%2C0-0.5-0.224-0.5-0.5c0-0.276%2C0.224-0.5%2C0.5-0.5H13V6.25%20C13%2C6.112%2C13.112%2C6%2C13.25%2C6h0.5C13.888%2C6%2C14%2C5.888%2C14%2C5.75v-1.5C14%2C4.112%2C13.888%2C4%2C13.75%2C4H13V3.25%20C13%2C3.112%2C13.112%2C3%2C13.25%2C3h0.5C13.888%2C3%2C14%2C2.888%2C14%2C2.75v-0.5C14%2C2.112%2C13.888%2C2%2C13.75%2C2H12V0.25%20C12%2C0.112%2C11.888%2C0%2C11.75%2C0h-1.5C10.112%2C0%2C10%2C0.112%2C10%2C0.25V2H4.414l1.4%2C5h3.936v2h-2.5C7.112%2C9%2C7%2C9.112%2C7%2C9.25%20V13h1.5C8.724%2C13%2C8.5%2C12.776%2C8.5%2C12.5c0-0.276%2C0.224-0.5%2C0.5-0.5H13v-1.5c0.276%2C0%2C0.5-0.224%2C0.5-0.5%20c0-0.276-0.224-0.5-0.5-0.5H13V8.25C13%2C8.112%2C12.888%2C8%2C12.75%2C8h-2.5C10.112%2C8%2C10%2C8.112%2C10%2C8.25V9v1h0.5%20c1.104%2C0%2C2%2C0.896%2C2%2C2H14v-0.5c0-0.276-0.224-0.5-0.5-0.5h-0.5c-0.276%2C0-0.5-0.224-0.5-0.5v-0.5h0.5%20c0.276%2C0%2C0.5%2C0.224%2C0.5%2C0.5c0%2C0.276%2C0.224%2C0.5%2C0.5%2C0.5h0.5V6.25C14%2C6.112%2C13.888%2C6%2C13.75%2C6z%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E)};
+
+/* PARTE 2: NOSSO TEMA CUSTOMIZADO COM ALTA ESPECIFICIDADE */
+/* Usando #welcome-page no início de cada regra para garantir prioridade */
+
+#welcome-page {
+    background-color: #2E8B57 !important; /* Fundo verde escuro e unificado */
+}
+
+#welcome-page .ui-header,
+#welcome-page .ui-footer,
+#welcome-page .ui-content {
+    background: transparent !important;
+    border: none !important;
+    color: white !important;
+}
+
+#welcome-page .ui-header .ui-title {
+    color: white !important;
+    text-shadow: 0 1px 1px rgba(0, 0, 0, 0.3) !important;
+}
+
+#welcome-page .ui-content h3 {
+    text-align: left;
+    font-size: 1.2em;
+    font-weight: normal;
+    margin: 0 0 20px 15px;
+    text-shadow: 0 1px 1px rgba(0, 0, 0, 0.4);
+}
+
+.menu-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    padding: 0 15px 15px 15px;
+}
+
+#welcome-page .menu-button {
+    display: flex !important;
+    flex-direction: column-reverse !important; 
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center;
+    text-shadow: none !important;
+    background-color: #ffffff !important;
+    color: #2E8B57 !important;
+    border: 1px solid #d4e0d4 !important;
+    border-radius: 12px !important;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    aspect-ratio: 1 / 1;
+    padding: 5px;
+    white-space: normal !important;
+    font-size: 0.9em !important;
+    font-weight: bold !important;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#welcome-page .menu-button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 7px 14px rgba(0, 0, 0, 0.2);
+}
+
+#welcome-page .menu-button::after {
+    margin: 0 0 8px 0 !important;
+    width: 44px !important;
+    height: 44px !important;
+    font-size: 44px !important;
+    background-color: #2E8B57 !important;
+    background-image: none !important; /* Força a remoção de qualquer imagem de fundo padrão */
+    color: #ffffff !important;
+    text-shadow: none !important;
+    border-radius: 50% !important;
+}
